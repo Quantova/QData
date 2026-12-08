@@ -55,6 +55,10 @@ verify checks the ML-DSA-65 signature, that the signer is the authority the reco
 
 A signing key is a 32 byte seed produced by generateKey. The seed stays with its holder and never appears in a record. A public key and a key identifier derived from it are what other parties use to verify.
 
+## Security
+
+The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is at testnet.
+
 ## License
 
 Apache-2.0 OR MIT. See LICENSE-APACHE and LICENSE-MIT.
